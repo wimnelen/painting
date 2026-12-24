@@ -22,7 +22,7 @@ For a video, replace the `<button>...</button>` line with:
 
 ## Changing text
 
-- Opening sentence: `class="intro"` in `index.html`. Update `og:description` to match.
+- Short site description: `description` and `og:description` near the top of `index.html`.
 - Biography: between `<main>` and `</main>` in `about.html`.
 - Menu and footer links: change them in both pages.
 
